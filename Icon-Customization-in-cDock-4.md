@@ -1,4 +1,4 @@
-Until a UI is created for custom icons here's what's supported in cDock 4.
+Until a GUI is created for custom icons here's what's supported in cDock 4.
 
 Theming app tiles
 
